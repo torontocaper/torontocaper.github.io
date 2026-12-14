@@ -1,6 +1,6 @@
 ---
-title: about me
-description:
+title: About Me
+description: Get to know me
 ---
 Hi, I'm Adam (aka @torontocaper).
 
